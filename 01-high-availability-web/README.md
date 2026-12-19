@@ -20,6 +20,7 @@ AWS上に高可用性・拡張性・セキュリティを考慮したWebシス�
   - IAM
   - Systems Manager
   - CloudWatch
+  - Simple Notification Service
 - Terraform
 - Amazon Linux 2023
 - Apache HTTP Server
@@ -48,12 +49,15 @@ AWS上に高可用性・拡張性・セキュリティを考慮したWebシス�
 - Secrets ManagerによるRDS認証情報の管理
 - IMDSv2の必須化
 
+### 運用
+- CloudWatch + SNSによる障害通知
+
 ### コスト管理
 - Auto Scalingの最大インスタンス数を制限
 - 検証終了後にTerraformで環境を削除
 
 ## 試験結果
-全16項目の試験を実施した。
+以下の試験を実施した。
 
 | 試験分類 | 結果 |
 |---|---|
@@ -64,12 +68,12 @@ AWS上に高可用性・拡張性・セキュリティを考慮したWebシス�
 | スケーリング試験 | OK |
 | Terraform構成差分確認試験 | OK |
 | 環境削除試験 | OK |
+| 障害検知・メール通知試験 | OK |
 
 詳細は[試験結果一覧](docs/test/_test-list.md)を参照。
 
 
 ## ドキュメント
-- [要件定義書](docs/requirements.md)
 - [設計書](docs/design.md)
 - [試験結果一覧](docs/test/_test-list.md)
 - [高可用性Webシステム構成図](docs/diagram/high-availability-web_diagram.png)

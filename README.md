@@ -11,7 +11,6 @@ aws-portfolio/
 └── 01-high-availability-web/
     ├── README.md
     ├── docs/
-    │   ├── requirements.md
     │   ├── design.md
     │   ├── diagram/
     │   └── test/
@@ -26,7 +25,6 @@ aws-portfolio/
 - Git / GitHub
 
 ## 取り組み内容
-- 要件定義
 - インフラ設計
 - Terraformによる環境構築
 - 試験

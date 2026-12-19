@@ -16,4 +16,4 @@
 | T14 | スケールイン試験 | [docs/test/T14_Scale-In.md](T14_Scale-In.md) | OK |
 | T15 | Terraform構成差分確認試験 | [docs/test/T15_Terraform-Idempotency.md](T15_Terraform-Idempotency.md) | OK |
 | T16 | Terraform環境削除試験 | [docs/test/T16_Terraform-Resource-Destruction.md](T16_Terraform-Resource-Destruction.md) | OK |
-
+| T17 | 障害検知・メール通知試験 | [docs/test/T17_Failure-Detection-and-Email-Notification.md](T17_Failure-Detection-and-Email-Notification.md) | OK |
